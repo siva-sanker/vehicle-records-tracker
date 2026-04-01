@@ -23,4 +23,3 @@ class Expenses(models.Model):
   total_service_cost=models.FloatField(blank=True,null=True)
   total_fuel_cost=models.FloatField(blank=True,null=True)
   total_repair_cost=models.FloatField(blank=True,null=True)
-
